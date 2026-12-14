@@ -306,6 +306,13 @@
   resolved "https://registry.yarnpkg.com/@colors/colors/-/colors-1.6.0.tgz#ec6cd237440700bc23ca23087f513c75508958b0"
   integrity sha512-Ir+AOibqzrIsL6ajt3Rz3LskB7OiMVHqltZmspbW/TJuTVuyOMirVqAkjfY6JISiLHgyNqicAC8AyHHGzNd/dA==
 
+"@commitizen/config@1.0.1":
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/@commitizen/config/-/config-1.0.1.tgz#6e4df65fe8906e77f41e2a361a4695657f176f04"
+  integrity sha512-nkXmq73uBNg/PJ7PNVNUZmNIhOWgPYPxxt2QZug57hjGwLU92t169eW87cG5hPtYnJVOhBW4O/aKy05PkCFYHQ==
+  dependencies:
+    strip-json-comments "^5.1.0"
+
 "@commitlint/config-conventional@^21.0.0":
   version "21.3.0"
   resolved "https://registry.yarnpkg.com/@commitlint/config-conventional/-/config-conventional-21.3.0.tgz#7bf2f83c8ddd0b0fbb054c43668d04afea03275a"
@@ -1878,19 +1885,17 @@ commitizen@^4.0.3:
     strip-bom "4.0.0"
     strip-json-comments "3.1.1"
 
-commitizen@^5.0.2:
-  version "5.0.2"
-  resolved "https://registry.yarnpkg.com/commitizen/-/commitizen-5.0.2.tgz#76a5986c1c798b5b2b55ad5f16fc2ee76a298fad"
-  integrity sha512-29OnS5kGBqYqNt8SAKhwOtt1zkbJx5JxWs2apxngIeqbYkTkOdS6Mqv53/z0ytLmwbgSvi9bEsAo4iBvOXyICQ==
+commitizen@^6.0.0:
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/commitizen/-/commitizen-6.0.0.tgz#e48a8a149daee144df9fa6845dda5604f83b2cdb"
+  integrity sha512-C0bxR+WmbXfWXVLrSsRPrGiG9u/VB4srQQIl50LSitBtO2pWyLbfDv6Gi030/DXCnQ/ZGZ4GtGCdSmblUhkRMQ==
   dependencies:
+    "@commitizen/config" "1.0.1"
     cachedir "2.4.0"
-    cz-conventional-changelog "3.3.0"
     dedent "1.7.2"
     detect-indent "7.0.2"
-    glob "15.0.0"
     inquirer "8.2.7"
     minimist "1.2.8"
-    strip-json-comments "5.1.0"
 
 compare-func@^2.0.0:
   version "2.0.0"
@@ -3648,14 +3653,6 @@ glob-parent@^5.1.2:
   integrity sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==
   dependencies:
     is-glob "^4.0.1"
-
-glob@15.0.0:
-  version "15.0.0"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.0.tgz#24c9eee52c056525883ffe2a857b51ba8508922c"
-  integrity sha512-tiRK5MxAsWTadBLU7T3r2hanLM785BdqH9cfQ9wSTQNU+yULR5gTNiHjB1jpp88qIbX1U+rdrCUXhNv9A2G91g==
-  dependencies:
-    minimatch "^11.0.5"
-    path-scurry "^4.1.0"
 
 glob@7.2.3, glob@^7.1.1, glob@^7.1.2, glob@^7.1.3, glob@^7.1.4:
   version "7.2.3"
@@ -6214,11 +6211,6 @@ path-scurry@^3.0.0:
     lru-cache "^11.0.0"
     minipass "^7.1.2"
 
-path-scurry@^4.1.0:
-  version "4.1.1"
-  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.1.tgz#6c7c9aaa707d4b15183a6cf4acd0f4035dd146f7"
-  integrity sha512-OUNyapo6VSWqXnt5z4+jhcd6/f8wYPXsxSPPkZXCI6fNHj+2AQk4wmc1KzDMVTKdSMNFjUbTOQGam3WNMIQ+LQ==
-
 path-type@^1.0.0:
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/path-type/-/path-type-1.1.0.tgz#59c44f7ee491da704da415da5a4070ba4f8fe441"
@@ -7458,7 +7450,7 @@ strip-json-comments@3.1.1, strip-json-comments@^3.1.0, strip-json-comments@^3.1.
   resolved "https://registry.yarnpkg.com/strip-json-comments/-/strip-json-comments-3.1.1.tgz#31f1281b3832630434831c310c01cccda8cbe006"
   integrity sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==
 
-strip-json-comments@5.1.0:
+strip-json-comments@^5.1.0:
   version "5.1.0"
   resolved "https://registry.yarnpkg.com/strip-json-comments/-/strip-json-comments-5.1.0.tgz#f66b505ae80936a4654377a05a7e5d44139f7fc0"
   integrity sha512-ErcwpJBYr8EfX/Br7JauOIGXoRE92w0hVtuS9j92UFgbATxA+WRSIZksSUDzEeItfWB/0QCEprTZT55RSINUHQ==
