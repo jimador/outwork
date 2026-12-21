@@ -1886,9 +1886,9 @@ commitizen@^4.0.3:
     strip-json-comments "3.1.1"
 
 commitizen@^6.0.0:
-  version "6.0.0"
-  resolved "https://registry.yarnpkg.com/commitizen/-/commitizen-6.0.0.tgz#e48a8a149daee144df9fa6845dda5604f83b2cdb"
-  integrity sha512-C0bxR+WmbXfWXVLrSsRPrGiG9u/VB4srQQIl50LSitBtO2pWyLbfDv6Gi030/DXCnQ/ZGZ4GtGCdSmblUhkRMQ==
+  version "6.1.0"
+  resolved "https://registry.yarnpkg.com/commitizen/-/commitizen-6.1.0.tgz#7c02fa4522be91f79be090dace9c50d54c776aac"
+  integrity sha512-QFw5hoAemzspQ/yI5hu+oSvMaMYU/CcVN2dMMxX/RRPDNJmnSnnsvuzmtHtDP8mLHGQwNoYYrNjGd3fvWor0og==
   dependencies:
     "@commitizen/config" "1.0.1"
     cachedir "2.4.0"
