@@ -2014,9 +2014,9 @@ combined-stream@^1.0.6, combined-stream@~1.0.6:
     delayed-stream "~1.0.0"
 
 commitizen@^6.0.0:
-  version "6.1.0"
-  resolved "https://registry.yarnpkg.com/commitizen/-/commitizen-6.1.0.tgz#7c02fa4522be91f79be090dace9c50d54c776aac"
-  integrity sha512-QFw5hoAemzspQ/yI5hu+oSvMaMYU/CcVN2dMMxX/RRPDNJmnSnnsvuzmtHtDP8mLHGQwNoYYrNjGd3fvWor0og==
+  version "6.1.1"
+  resolved "https://registry.yarnpkg.com/commitizen/-/commitizen-6.1.1.tgz#b7d1a948951fecf4824dbf7e4f668a689c20fc87"
+  integrity sha512-IbOwsSomNjJ8eD4ZGPvcY3wiHwRCQswkd2pnYWUphDdpiMbMrnDlS8aBb4UV7KhY9+gQsD2bHBEamGTyEFuJCg==
   dependencies:
     "@commitizen/config" "1.0.1"
     cachedir "2.4.0"
